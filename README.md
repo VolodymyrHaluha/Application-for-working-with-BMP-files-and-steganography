@@ -1,5 +1,3 @@
----
-
 ## Task Description
 
 As part of a team project, we developed an application based on **Windows Forms App (.NET Framework 4.8)** that allows users to work with 24-bit BMP files.
@@ -33,8 +31,6 @@ For convenience, a **Help menu** was added, containing:
 * User manual
 * Information about the application
 * Information about the author
-
----
 
 ## Results
 
